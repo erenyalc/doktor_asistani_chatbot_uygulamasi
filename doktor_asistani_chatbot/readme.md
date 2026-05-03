@@ -1,0 +1,1 @@
+uvicorn dr_asistan_api:app --reload
