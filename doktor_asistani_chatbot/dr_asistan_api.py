@@ -1,6 +1,7 @@
 """
-
-
+FastAPI ve Gemini 2.5 flash ile doktor asistanı uyguaması
+Her kullanıcı için ayrı bir memory tutacak. Kullanıcı geçmişini hasta adına göre seçecek.
+127.0.0.1:8000 portunda çaışacak.
 """
 
 import os
